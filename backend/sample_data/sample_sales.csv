@@ -1,0 +1,16 @@
+date,product_name,category,region,customer_name,customer_email,quantity,unit_price,cost_price
+2026-01-05,Wireless Mouse,Electronics,Kampala,Grace Nakato,grace.n@example.com,3,25000,15000
+2026-01-07,USB-C Cable,Electronics,Kampala,John Okello,john.o@example.com,10,12000,6000
+2026-01-10,Office Chair,Furniture,Jinja,Peter Mugisha,peter.m@example.com,1,350000,220000
+2026-01-15,Wireless Mouse,Electronics,Mbarara,Sarah Atim,sarah.a@example.com,5,25000,15000
+2026-01-20,Laptop Stand,Electronics,Kampala,Grace Nakato,grace.n@example.com,2,60000,35000
+2026-02-02,Office Chair,Furniture,Kampala,David Ssentongo,david.s@example.com,4,350000,220000
+2026-02-05,USB-C Cable,Electronics,Gulu,Mary Achen,mary.a@example.com,15,12000,6000
+2026-02-12,Standing Desk,Furniture,Jinja,Peter Mugisha,peter.m@example.com,1,900000,600000
+2026-02-18,Wireless Mouse,Electronics,Mbarara,Sarah Atim,sarah.a@example.com,6,25000,15000
+2026-02-25,Laptop Stand,Electronics,Kampala,John Okello,john.o@example.com,3,60000,35000
+2026-03-01,Office Chair,Furniture,Kampala,Grace Nakato,grace.n@example.com,2,350000,220000
+2026-03-08,Standing Desk,Furniture,Mbarara,Sarah Atim,sarah.a@example.com,2,900000,600000
+2026-03-15,USB-C Cable,Electronics,Gulu,Mary Achen,mary.a@example.com,20,12000,6000
+2026-03-22,Wireless Mouse,Electronics,Jinja,Peter Mugisha,peter.m@example.com,4,25000,15000
+2026-03-28,Laptop Stand,Electronics,Kampala,David Ssentongo,david.s@example.com,5,60000,35000
