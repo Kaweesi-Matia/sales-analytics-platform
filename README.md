@@ -270,5 +270,5 @@ sales-analytics-platform/
   `.env` matches the URL your React app is actually running on
   (`http://localhost:5173` by default).
 - **`psql: command not found`** — on Windows, you may need to add
-  PostgreSQL's `bin` folder to your PATH, or use the "SQL Shell (psql)"
+  PostgreSQL's  `bin` folder to your PATH, or use the "SQL Shell (psql)"
   app that comes with the installer instead of a regular terminal.
