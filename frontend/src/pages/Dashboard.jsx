@@ -5,7 +5,7 @@ import FiltersBar from '../components/FiltersBar'
 import RevenueTrendChart from '../components/RevenueTrendChart'
 import TopProductsChart from '../components/TopProductsChart'
 import TopRegionsChart from '../components/TopRegionsChart'
-import apiClient from '../api/client'
+import apiClient, { API_BASE_URL } from '../api/client'
 
 export default function Dashboard() {
   const [filters, setFilters] = useState({})
@@ -47,7 +47,7 @@ export default function Dashboard() {
   function handleExport() {
     const params = new URLSearchParams(filters).toString()
     const token = localStorage.getItem('access_token')
-    fetch(`http://localhost:8000/dashboard/export?${params}`, {
+    fetch(`${API_BASE_URL}/dashboard/export?${params}`, {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => res.blob())
